@@ -1,0 +1,29 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace BeepAndInput
+{
+
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            // Get age from user
+            Console.Write("How old are you");
+            var age = Console.ReadLine();
+
+            // Display message with string concatenation
+            Console.WriteLine("The best age is " +age);
+
+            Console.ReadLine();
+
+            // Play a beep sound
+            Console.Beep();
+        }
+
+    }
+
+}
